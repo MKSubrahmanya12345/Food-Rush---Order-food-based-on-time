@@ -1,0 +1,32 @@
+{
+  "name": "foodrush-server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "seed": "node scripts/seedDatabase.js",
+    "test": "jest --runInBand --forceExit",
+    "ml:fake": "python ml/generate_fake_data.py",
+    "ml:train": "python ml/train_model.py",
+    "ml:install": "pip install -r ml/requirements.txt"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "FoodRush — Food delivery backend with ML-powered ETA prediction",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.22.0",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.14",
+    "supertest": "^6.3.4"
+  }
+}

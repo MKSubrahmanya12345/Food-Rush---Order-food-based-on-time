@@ -1,0 +1,8 @@
+# FoodRush — ml/requirements.txt
+xgboost
+scikit-learn
+pandas
+numpy
+joblib
+river
+mysql-connector-python
